@@ -1,10 +1,10 @@
 {
-  "version": "7.0.0",
+  "version": "7.1.0",
   "released": "2026-12-19",
   "url": "https://matthewksc1219.github.io/bible-quest/",
   "notes": {
-    "zh-Hant": "故事加到 100 個，新增冒險地圖、每日尋寶、動畫短片模式，整體版面重新設計。",
-    "zh-Hans": "故事加到 100 个，新增冒险地图、每日寻宝、动画短片模式，整体版面重新设计。",
-    "en": "100 stories, adventure map, daily treasure hunt, animated short-film mode and redesigned layout."
+    "zh-Hant": "修復故事完成慶祝翻卡文字直排重疊問題，卡片回復正常橫排。",
+    "zh-Hans": "修复故事完成庆祝翻卡文字直排重叠问题，卡片恢复正常横排。",
+    "en": "Fixes vertical overlapping text on the story completion celebration card."
   }
 }
