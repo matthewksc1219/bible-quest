@@ -33,3 +33,7 @@
 # Bible Quest (English)
 
 An interactive Bible learning web app for Hong Kong Primary 1–6 and SEN learners. Progress stays on the device. AI analysis is local by default with zero upload; optional bring-your-own keys are stored only on the device and excluded from exports. No ads for children, SEN, or church use.
+
+## 授權
+
+MIT License 開源，冇廣告版、免費、任何人都可以用。見 [LICENSE](LICENSE)。
