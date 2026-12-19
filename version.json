@@ -1,10 +1,10 @@
 {
-  "version": "5.1.0",
+  "version": "6.0.0",
   "released": "2026-12-19",
   "url": "https://matthewksc1219.github.io/bible-quest/",
   "notes": {
-    "zh-Hant": "修復頁面漏出程式碼及溢出問題，新版本提示改為正確封裝、每日查一次同源。",
-    "zh-Hans": "修复页面漏出程式码及溢出问题，新版本提示改为正确封装、每日查一次同源。",
-    "en": "Fixes leaked code text and overflow; update check is properly encapsulated and same-origin daily."
+    "zh-Hant": "新增 15 個聖經故事，總數 45 個（初小／中小／高小各 15 個），貼紙簿同步更新。",
+    "zh-Hans": "新增 15 个圣经故事，总数 45 个（初小／中小／高小各 15 个），贴纸簿同步更新。",
+    "en": "Adds 15 new Bible stories, 45 in total (15 per age group), with sticker book updated."
   }
 }
