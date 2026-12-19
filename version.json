@@ -1,10 +1,10 @@
 {
-  "version": "1.0.0",
+  "version": "5.1.0",
   "released": "2026-12-19",
-  "url": "https://github.com/matthewksc1219/bible-quest",
+  "url": "https://matthewksc1219.github.io/bible-quest/",
   "notes": {
-    "zh-Hant": "加入新版本提示：發現更新會溫和提醒，可稍後或跳過。",
-    "zh-Hans": "加入新版本提示：发现更新会温和提醒，可稍后或跳过。",
-    "en": "Adds gentle update notifications with remind-later and skip options."
+    "zh-Hant": "修復頁面漏出程式碼及溢出問題，新版本提示改為正確封裝、每日查一次同源。",
+    "zh-Hans": "修复页面漏出程式码及溢出问题，新版本提示改为正确封装、每日查一次同源。",
+    "en": "Fixes leaked code text and overflow; update check is properly encapsulated and same-origin daily."
   }
 }
