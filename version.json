@@ -1,10 +1,10 @@
 {
-  "version": "7.1.0",
-  "released": "2026-12-19",
+  "version": "7.2.0",
+  "released": "2026-12-21",
   "url": "https://matthewksc1219.github.io/bible-quest/",
   "notes": {
-    "zh-Hant": "修復故事完成慶祝翻卡文字直排重疊問題，卡片回復正常橫排。",
-    "zh-Hans": "修复故事完成庆祝翻卡文字直排重叠问题，卡片恢复正常横排。",
-    "en": "Fixes vertical overlapping text on the story completion celebration card."
+    "zh-Hant": "新增家長一分鐘週報：最近 7 日玩咗幾日、完成故事、答題、重溫同打卡一眼睇晒，附一步陪練建議同三語一鍵複製；全部本機計算、唔上傳、唔排名。",
+    "zh-Hans": "新增家长一分钟周报：最近 7 日玩了几天、完成故事、答题、复习和打卡一眼看清，附一步陪练建议和三语一键复制；全部本机计算、不上传、不排名。",
+    "en": "Adds a one-minute parent weekly report: days played, stories, questions, reviews and check-ins over the last 7 days, with one gentle next step and trilingual copy; computed on-device, nothing uploaded, no ranking."
   }
 }
